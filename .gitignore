@@ -1,0 +1,25 @@
+# CLion / JetBrains
+.idea/
+shelf/
+workspace.xml
+queries/
+dataSources.local.xml
+httpRequests/
+
+# CMake build folders
+build/
+cmake-build-debug/
+cmake-build-release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Compiled binaries
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
